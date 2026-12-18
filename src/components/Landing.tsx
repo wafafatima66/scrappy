@@ -1,27 +1,10 @@
 import type React from "react";
 import Link from "next/link";
-import { PLAY_URL, TESTER_URL, accessMail, CONTACT_EMAIL } from "@/lib/site";
+import { TESTER_URL, accessMail, CONTACT_EMAIL } from "@/lib/site";
+import { PlayBtn, WebBtn } from "./CtaButtons";
 import HeroPages from "./HeroPages";
 import NativeRedirect from "./NativeRedirect";
 import TrackClicks from "./TrackClicks";
-
-const PlayIcon = () => (
-  <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-    <path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.5l16-9.4a.6.6 0 0 0 0-1L4.9 2.1c-.4-.3-.9 0-.9.5z" />
-  </svg>
-);
-
-const PlayBtn = ({ place, label = "Get it on Google Play" }: { place: string; label?: string }) => (
-  <a className="lp-btn play" href={PLAY_URL} data-play="" data-track="play_store" data-place={place} target="_blank" rel="noopener noreferrer">
-    <PlayIcon /> {label}
-  </a>
-);
-
-const WebBtn = ({ place, label = "Try it on the web" }: { place: string; label?: string }) => (
-  <Link className="lp-btn ghost" href="/app/" data-track="try_web" data-place={place}>
-    ✦ {label}
-  </Link>
-);
 
 const FEATURES: { icon: string; title: string; text: string }[] = [
   { icon: "📅", title: "One page a day", text: "Today’s page is always ready. Open the app, start decorating, done. Older days stay in your book." },
@@ -108,6 +91,7 @@ export default function Landing() {
           <a href="#why">Why Patchlet</a>
           <a href="#get">Get the app</a>
           <a href="#faq">FAQ</a>
+          <Link href="/blog/">Blog</Link>
         </nav>
         <PlayBtn place="header" label="Google Play" />
       </header>
@@ -331,6 +315,7 @@ export default function Landing() {
       <footer className="lp-foot">
         <span>© {new Date().getFullYear()} Patchlet</span>
         <nav aria-label="Footer">
+          <Link href="/blog/">Blog</Link>
           <Link href="/privacy/">Privacy</Link>
           <Link href="/delete-account/">Delete account</Link>
           <a href={`mailto:${CONTACT_EMAIL}`}>Contact</a>

@@ -1,5 +1,5 @@
 // Website-wide constants. Change them here (or with the NEXT_PUBLIC_* settings in Vercel).
-const DEFAULT_SITE = "https://scrappy-jade.vercel.app";
+const DEFAULT_SITE = "https://patchlet-app.vercel.app";
 // Accepts "example.com" or "https://example.com/"; anything that isn't a web address is ignored so a typo can't break the build.
 function cleanSite(v: string | undefined): string {
   const t = (v ?? "").trim().replace(/\/+$/, "");
