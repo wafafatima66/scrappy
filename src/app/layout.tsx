@@ -33,6 +33,7 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESC,
   keywords: ["scrapbook app", "digital scrapbook", "journal app", "daily journal", "photo journal", "gratitude journal", "planner", "Android journal app"],
+  verification: { google: "LSjTWCC5TXZ8oXtdbBsFimx7xwDSXiYGp1Sse7vb6BQ" },
   alternates: { canonical: "/" },
   openGraph: { title: TITLE, description: DESC, url: "/", siteName: "Patchlet", type: "website", images: [{ url: "/og.png", width: 1024, height: 500, alt: "Patchlet scrapbook journal" }] },
   twitter: { card: "summary_large_image", title: TITLE, description: DESC, images: ["/og.png"] },
